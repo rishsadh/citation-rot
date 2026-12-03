@@ -1,0 +1,1867 @@
+{
+  "by_cited_month": {
+    "2025-03": {
+      "counts": {
+        "blocked": 169,
+        "dead": 33,
+        "live": 452,
+        "moved": 62,
+        "other": 11,
+        "server-error": 4,
+        "soft-404": 1,
+        "unreachable": 28
+      },
+      "gone": 34,
+      "live": 452,
+      "n": 760,
+      "not_live": 128,
+      "resolved": 580,
+      "unresolved": 180
+    },
+    "2025-04": {
+      "counts": {
+        "blocked": 272,
+        "dead": 59,
+        "live": 762,
+        "moved": 105,
+        "other": 8,
+        "server-error": 3,
+        "soft-404": 0,
+        "unreachable": 22
+      },
+      "gone": 59,
+      "live": 762,
+      "n": 1231,
+      "not_live": 189,
+      "resolved": 951,
+      "unresolved": 280
+    }
+  },
+  "by_engine": {
+    "google": {
+      "counts": {
+        "blocked": 172,
+        "dead": 41,
+        "live": 545,
+        "moved": 73,
+        "other": 2,
+        "server-error": 3,
+        "soft-404": 0,
+        "unreachable": 13
+      },
+      "gone": 41,
+      "live": 545,
+      "n": 849,
+      "not_live": 130,
+      "resolved": 675,
+      "unresolved": 174
+    },
+    "openai": {
+      "counts": {
+        "blocked": 176,
+        "dead": 41,
+        "live": 384,
+        "moved": 51,
+        "other": 13,
+        "server-error": 2,
+        "soft-404": 1,
+        "unreachable": 23
+      },
+      "gone": 42,
+      "live": 384,
+      "n": 691,
+      "not_live": 118,
+      "resolved": 502,
+      "unresolved": 189
+    },
+    "perplexity": {
+      "counts": {
+        "blocked": 181,
+        "dead": 25,
+        "live": 634,
+        "moved": 90,
+        "other": 6,
+        "server-error": 3,
+        "soft-404": 0,
+        "unreachable": 29
+      },
+      "gone": 25,
+      "live": 634,
+      "n": 968,
+      "not_live": 147,
+      "resolved": 781,
+      "unresolved": 187
+    }
+  },
+  "counts": {
+    "blocked": 441,
+    "dead": 92,
+    "live": 1214,
+    "moved": 167,
+    "other": 19,
+    "server-error": 7,
+    "soft-404": 1,
+    "unreachable": 50
+  },
+  "gone": 93,
+  "live": 1214,
+  "moved_to_home": 12,
+  "n": 1991,
+  "not_live": 317,
+  "prev_month": "2026-11",
+  "reasons": {
+    "blocked": {
+      "HTTP 401": 5,
+      "HTTP 403": 316,
+      "HTTP 405": 2,
+      "HTTP 406": 7,
+      "HTTP 429": 5,
+      "robots.txt disallows": 97,
+      "robots.txt returned 500": 2,
+      "robots.txt returned 523": 1
+    },
+    "other": {
+      "HTTP 400": 2,
+      "HTTP 499": 1,
+      "tls: CERTIFICATE_VERIFY_FAILED": 14,
+      "tls: SSLV3_ALERT_HANDSHAKE_FAILURE": 1,
+      "tls: UNEXPECTED_EOF_WHILE_READING": 1
+    },
+    "server-error": {
+      "HTTP 500": 1,
+      "HTTP 503": 2,
+      "HTTP 521": 4
+    },
+    "unreachable": {
+      "RemoteDisconnected": 1,
+      "[Errno 101] Network is unreachable": 2,
+      "connection-reset": 1,
+      "dns": 19,
+      "redirect loop": 1,
+      "timeout": 26
+    }
+  },
+  "resolved": 1531,
+  "retried": 41,
+  "top_hosts": {
+    "apnews.com": {
+      "counts": {
+        "blocked": 12,
+        "dead": 0,
+        "live": 0,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 0,
+      "n": 12,
+      "not_live": 0,
+      "resolved": 0,
+      "unresolved": 12
+    },
+    "arxiv.org": {
+      "counts": {
+        "blocked": 0,
+        "dead": 0,
+        "live": 12,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 12,
+      "n": 12,
+      "not_live": 0,
+      "resolved": 12,
+      "unresolved": 0
+    },
+    "cloud.google.com": {
+      "counts": {
+        "blocked": 0,
+        "dead": 0,
+        "live": 7,
+        "moved": 2,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 7,
+      "n": 9,
+      "not_live": 2,
+      "resolved": 9,
+      "unresolved": 0
+    },
+    "en.wikipedia.org": {
+      "counts": {
+        "blocked": 0,
+        "dead": 0,
+        "live": 25,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 25,
+      "n": 25,
+      "not_live": 0,
+      "resolved": 25,
+      "unresolved": 0
+    },
+    "github.com": {
+      "counts": {
+        "blocked": 0,
+        "dead": 2,
+        "live": 21,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 2,
+      "live": 21,
+      "n": 23,
+      "not_live": 2,
+      "resolved": 23,
+      "unresolved": 0
+    },
+    "huggingface.co": {
+      "counts": {
+        "blocked": 0,
+        "dead": 0,
+        "live": 11,
+        "moved": 1,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 11,
+      "n": 12,
+      "not_live": 1,
+      "resolved": 12,
+      "unresolved": 0
+    },
+    "pmc.ncbi.nlm.nih.gov": {
+      "counts": {
+        "blocked": 0,
+        "dead": 0,
+        "live": 11,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 11,
+      "n": 11,
+      "not_live": 0,
+      "resolved": 11,
+      "unresolved": 0
+    },
+    "ru.wikipedia.org": {
+      "counts": {
+        "blocked": 0,
+        "dead": 0,
+        "live": 10,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 10,
+      "n": 10,
+      "not_live": 0,
+      "resolved": 10,
+      "unresolved": 0
+    },
+    "www.axios.com": {
+      "counts": {
+        "blocked": 8,
+        "dead": 0,
+        "live": 0,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 0,
+      "n": 8,
+      "not_live": 0,
+      "resolved": 0,
+      "unresolved": 8
+    },
+    "www.bbc.com": {
+      "counts": {
+        "blocked": 0,
+        "dead": 0,
+        "live": 8,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 8,
+      "n": 8,
+      "not_live": 0,
+      "resolved": 8,
+      "unresolved": 0
+    },
+    "www.ft.com": {
+      "counts": {
+        "blocked": 11,
+        "dead": 0,
+        "live": 0,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 0,
+      "n": 11,
+      "not_live": 0,
+      "resolved": 0,
+      "unresolved": 11
+    },
+    "www.google.com": {
+      "counts": {
+        "blocked": 24,
+        "dead": 0,
+        "live": 0,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 0,
+      "n": 24,
+      "not_live": 0,
+      "resolved": 0,
+      "unresolved": 24
+    },
+    "www.reddit.com": {
+      "counts": {
+        "blocked": 25,
+        "dead": 0,
+        "live": 0,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 0,
+      "n": 25,
+      "not_live": 0,
+      "resolved": 0,
+      "unresolved": 25
+    },
+    "www.reuters.com": {
+      "counts": {
+        "blocked": 18,
+        "dead": 0,
+        "live": 0,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 0,
+      "n": 18,
+      "not_live": 0,
+      "resolved": 0,
+      "unresolved": 18
+    },
+    "www.youtube.com": {
+      "counts": {
+        "blocked": 0,
+        "dead": 0,
+        "live": 25,
+        "moved": 0,
+        "other": 0,
+        "server-error": 0,
+        "soft-404": 0,
+        "unreachable": 0
+      },
+      "gone": 0,
+      "live": 25,
+      "n": 25,
+      "not_live": 0,
+      "resolved": 25,
+      "unresolved": 0
+    }
+  },
+  "unresolved": 460,
+  "vs_prev": {
+    "changed": [
+      {
+        "distance": 44,
+        "title_after": "Neuroscience - Latest research and news | NatureClose bannerClose banner",
+        "title_before": "Client Challenge",
+        "url": "https://www.nature.com/subjects/neuroscience"
+      },
+      {
+        "distance": 41,
+        "title_after": "美国之音中文网新闻 - 美国之音中文网",
+        "title_before": "美国之音中文网新闻 - 美国之音中文网",
+        "url": "https://www.voachinese.com/z/1739"
+      },
+      {
+        "distance": 39,
+        "title_after": "",
+        "title_before": "",
+        "url": "https://harpersbazaar.com.au/best-fragrances-for-men/"
+      },
+      {
+        "distance": 37,
+        "title_after": "即時 | 聯合新聞網",
+        "title_before": "即時 | 聯合新聞網",
+        "url": "https://udn.com/news/breaknews/1"
+      },
+      {
+        "distance": 37,
+        "title_after": "Aladdin, ma perché l’oggetto magico viene chiamato “lampada”?",
+        "title_before": "Bot Verification",
+        "url": "https://www.bestmovie.it/news/aladdin-ma-perche-loggetto-magico-viene-chiamato-lampada/917050/"
+      },
+      {
+        "distance": 37,
+        "title_after": "Stress Hormones Epinephrine and Corticosterone Selectively Modulate Herpes Simplex Virus 1 (HSV-1) and HSV-2 Productive Infections in Adult Sympathetic, but Not Sensory, Neurons - PMC Lock",
+        "title_before": "Checking your browser - reCAPTCHA",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5469259/"
+      },
+      {
+        "distance": 37,
+        "title_after": "Waves | AVAWAVES",
+        "title_before": "Client Challenge",
+        "url": "https://avawaves.bandcamp.com/album/waves"
+      },
+      {
+        "distance": 37,
+        "title_after": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles | NBC NewsNBC News LogoSearchSearch",
+        "title_before": "NBC News - Breaking Headlines and Video Reports on World, U.S. and Local Angles | NBC NewsNBC News LogoSearchSearch",
+        "url": "https://www.nbcnews.com/"
+      },
+      {
+        "distance": 36,
+        "title_after": "BBC - Home",
+        "title_before": "BBC - Home",
+        "url": "https://www.bbc.co.uk/"
+      },
+      {
+        "distance": 35,
+        "title_after": "",
+        "title_before": "",
+        "url": "https://www.ap-systems.de/de/reinraum/reinraumklassen-und-normen"
+      },
+      {
+        "distance": 35,
+        "title_after": "Prompt Engineering for AI Guide | Google Cloud",
+        "title_before": "Prompt Engineering for AI Guide | Google Cloud",
+        "url": "https://cloud.google.com/discover/what-is-prompt-engineering"
+      },
+      {
+        "distance": 35,
+        "title_after": "",
+        "title_before": "",
+        "url": "https://www.bilibili.com/video/BV1RN411V7KC/"
+      },
+      {
+        "distance": 34,
+        "title_after": "方力申宣布與葉萱結婚！強調自爆婚訊並非雙喜臨門 舊愛鄧麗欣六字回應",
+        "title_before": "方力申宣布與葉萱結婚！強調自爆婚訊並非雙喜臨門 舊愛鄧麗欣六字回應",
+        "url": "https://www.stheadline.com/tv/tv-entertainment/3428774/%E6%96%B9%E5%8A%9B%E7%94%B3%E5%AE%A3%E5%B8%83%E8%88%87%E8%91%89%E8%90%B1%E7%B5%90%E5%A9%9A%E5%BC%B7%E8%AA%BF%E8%87%AA%E7%88%86%E5%A9%9A%E8%A8%8A%E4%B8%A6%E9%9D%9E%E9%9B%99%E5%96%9C%E8%87%A8%E9%96%80-%E8%88%8A%E6%84%9B%E9%84%A7%E9%BA%97%E6%AC%A3%E5%85%AD%E5%AD%97%E5%9B%9E%E6%87%89"
+      },
+      {
+        "distance": 33,
+        "title_after": "Titles owned by Seguin Public Library",
+        "title_before": "Titles owned by Seguin Public Library",
+        "url": "https://seguin.biblionix.com/catalog/titles/"
+      },
+      {
+        "distance": 33,
+        "title_after": "News in the Artificial Intelligence category",
+        "title_before": "News in the Artificial Intelligence category",
+        "url": "https://www.bleepingcomputer.com/news/artificial-intelligence/"
+      },
+      {
+        "distance": 33,
+        "title_after": "",
+        "title_before": "富兰克林·罗斯福 - MBA智库百科",
+        "url": "https://wiki.mbalib.com/wiki/%E5%AF%8C%E5%85%B0%E5%85%8B%E6%9E%97%C2%B7%E7%BD%97%E6%96%AF%E7%A6%8F"
+      },
+      {
+        "distance": 32,
+        "title_after": "Dailymotion",
+        "title_before": "Dailymotion",
+        "url": "https://www.dailymotion.com/video/x377app"
+      },
+      {
+        "distance": 32,
+        "title_after": "Indie Plus Size Friendly Lolita Fashion Brand. We have XS to 7XL. – Night Whisper Design",
+        "title_before": "Indie Plus Size Friendly Lolita Fashion Brand. We have XS to 7XL. – Night Whisper Design",
+        "url": "https://nightwhisperdesign.com/"
+      },
+      {
+        "distance": 32,
+        "title_after": "Current World Population: 8,298,979,488chevronchevronchevronIndia: 1.48B (17.8% of world population)China: 1.41B (17.0% of world population)Rest of Africa: 829M (10.0% of world population), 52 countri",
+        "title_before": "Current World Population: 8,298,979,488chevronchevronchevron",
+        "url": "https://worldpopulationreview.com/"
+      },
+      {
+        "distance": 32,
+        "title_after": "Security Advisories & Bulletins",
+        "title_before": "Security Advisories | Atlassian",
+        "url": "https://www.atlassian.com/trust/security/advisories"
+      },
+      {
+        "distance": 32,
+        "title_after": "Grounding LLMs | Microsoft Community HubLikeCommentLikeReplyLikeReplyLikeReplyLikeReplyLikeReplyLikeReplyLikeReplyLikeReplyLikeReplyLikeReplyCalifornia Consumer Privacy Act (CCPA) Opt-Out Icon",
+        "title_before": "",
+        "url": "https://techcommunity.microsoft.com/blog/fasttrackforazureblog/grounding-llms/3843857"
+      },
+      {
+        "distance": 32,
+        "title_after": "",
+        "title_before": "",
+        "url": "https://www.bilibili.com/video/BV1uiB2YJEvw/"
+      },
+      {
+        "distance": 31,
+        "title_after": "Hoвости | Turkmen.News",
+        "title_before": "Hoвости | Turkmen.News",
+        "url": "https://turkmen.news/"
+      },
+      {
+        "distance": 31,
+        "title_after": "Voici Gemini, votre nouvel assistant d'IA personnel",
+        "title_before": "Introducing Gemini, your new personal AI assistant",
+        "url": "https://gemini.google/assistant/"
+      },
+      {
+        "distance": 31,
+        "title_after": "How to Reduce Commercial Trucking Insurance Costs | eCapital",
+        "title_before": "How to Reduce Commercial Trucking Insurance Costs | eCapital",
+        "url": "https://ecapital.com/blog/top-11-ways-to-reduce-trucking-insurance-premiums/"
+      },
+      {
+        "distance": 31,
+        "title_after": "全球 | 聯合新聞網",
+        "title_before": "全球 | 聯合新聞網",
+        "url": "https://udn.com/news/cate/2/7225"
+      },
+      {
+        "distance": 31,
+        "title_after": "Ronda Somontano | Noticias de Barbastro y el Somontano",
+        "title_before": "Ronda Somontano | Noticias de Barbastro y el Somontano",
+        "url": "https://rondasomontano.com/"
+      },
+      {
+        "distance": 31,
+        "title_after": "Validating browser…",
+        "title_before": "Turkey’s SAR/GMTI Radar Capabilities | DefenceHub | Global Military & Security Forum",
+        "url": "https://defencehub.live/threads/turkey%E2%80%99s-sar-gmti-radar-capabilities.3746/"
+      },
+      {
+        "distance": 30,
+        "title_after": "Checking your browser...",
+        "title_before": "Creutzfeldt-Jakob disease: a systematic review of global incidence, prevalence, infectivity, and incubation",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31876504/"
+      },
+      {
+        "distance": 30,
+        "title_after": "",
+        "title_before": "",
+        "url": "https://nhandan.vn/nhung-cot-moc-danh-dau-su-hinh-thanh-va-phat-trien-cua-tri-tue-nhan-tao-post742632.html"
+      },
+      {
+        "distance": 30,
+        "title_after": "Lewis Hamilton: Breaking News, Rumors & Highlights | Yardbarker",
+        "title_before": "Lewis Hamilton: Breaking News, Rumors & Highlights | Yardbarker",
+        "url": "https://www.yardbarker.com/formula_one/players/lewis_hamilton/76811"
+      },
+      {
+        "distance": 29,
+        "title_after": "Every Kardashian-Jenner Family Business Venture — Kim K Skky Partners Equity Firm Skims",
+        "title_before": "Every Kardashian-Jenner Family Business Venture — Kim K Skky Partners Equity Firm Skims",
+        "url": "https://www.lofficielibiza.com/fashion/every-kardashian-family-business-kylie-cosmetics-skims-kkw"
+      },
+      {
+        "distance": 29,
+        "title_after": "‘Elon Musk will be stepping back,' Donald Trump tells members of cabinet: Report | World News",
+        "title_before": "‘Elon Musk will be stepping back,' Donald Trump tells members of cabinet: Report | World News",
+        "url": "https://www.hindustantimes.com/world-news/elon-musk-will-be-stepping-back-donald-trump-tells-members-of-cabinet-report-101743609019761.html"
+      },
+      {
+        "distance": 29,
+        "title_after": "150 TOP TRAVEL INFLUENCERS LIVING THE INTERNET’S MOST ENVIED LIFESTYLES IN 2026",
+        "title_before": "150 TOP TRAVEL INFLUENCERS LIVING THE INTERNET’S MOST ENVIED LIFESTYLES IN 2026",
+        "url": "https://www.amraandelma.com/100-top-travel-influencers/"
+      },
+      {
+        "distance": 29,
+        "title_after": "Checking your browser - reCAPTCHA",
+        "title_before": "Context and Time in Causal Learning: Contingency and Mood Dependent Effects - PMC Lock",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3655027/"
+      },
+      {
+        "distance": 28,
+        "title_after": "Perplexity adds source citation to its Sonar API for better search capabilities",
+        "title_before": "Perplexity adds source citation to its Sonar API for better search capabilities",
+        "url": "https://the-decoder.com/perplexity-adds-source-citation-to-its-sonar-api-for-better-search-capabilities/"
+      },
+      {
+        "distance": 28,
+        "title_after": "Multilingual Meeting Transcription in 100+ Languages [2026]",
+        "title_before": "Multilingual Meeting Transcription in 100+ Languages [2026]",
+        "url": "https://fireflies.ai/blog/fireflies-multi-language-transcription"
+      },
+      {
+        "distance": 28,
+        "title_after": "Отключение газа: что делать, если облгаз перекрыл трубу без причины",
+        "title_before": "Отключение газа: что делать, если облгаз перекрыл трубу без причины",
+        "url": "https://hvylya.net/news/245168-ukraincam-obyasnili-chto-delat-esli-oblgaz-otklyuchil-gaz"
+      },
+      {
+        "distance": 28,
+        "title_after": "Calendário (que dia é hoje e o que se comemora) - Calendarr",
+        "title_before": "Calendário (que dia é hoje e o que se comemora) - Calendarr",
+        "url": "https://www.calendarr.com/brasil/"
+      },
+      {
+        "distance": 27,
+        "title_after": "Community Impacts of Mountaintop Removal | Appalachian Voices",
+        "title_before": "Community Impacts of Mountaintop Removal | Appalachian Voices",
+        "url": "https://appvoices.org/end-mountaintop-removal/mtr101/community/"
+      },
+      {
+        "distance": 27,
+        "title_after": "Salesforce (CRM) Stock Price, Chart & News",
+        "title_before": "Salesforce (CRM) Stock Price, Chart & News",
+        "url": "https://stockanalysis.com/stocks/crm/"
+      },
+      {
+        "distance": 27,
+        "title_after": "Large language models in radiology: fundamentals, applications, ethical considerations, risks, and future directions - PMC Lock",
+        "title_before": "Checking your browser - reCAPTCHA",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10916534/"
+      },
+      {
+        "distance": 27,
+        "title_after": "HelpX",
+        "title_before": "HelpX",
+        "url": "https://www.helpx.net/"
+      },
+      {
+        "distance": 27,
+        "title_after": "Дигитална компетентност за учители: как да проверим и подобримШестте области на DigCompEdu",
+        "title_before": "Дигитална компетентност за учители. Как да проверим и да подобрим дигиталната си компетентност? - КРЕАТИВНОСТ",
+        "url": "https://cpocreativity.com/%D0%B4%D0%B8%D0%B3%D0%B8%D1%82%D0%B0%D0%BB%D0%BD%D0%B0-%D0%BA%D0%BE%D0%BC%D0%BF%D0%B5%D1%82%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D1%81%D1%82-%D0%B7%D0%B0-%D1%83%D1%87%D0%B8%D1%82%D0%B5%D0%BB%D0%B8/"
+      },
+      {
+        "distance": 26,
+        "title_after": "东京地铁将于2025年3月28日除权除息，1股派股息40JPY",
+        "title_before": "Document",
+        "url": "https://www.moomoo.com/hans/news/post/44910031/tokyo-metro-to-go-ex-dividend-on-march-28th-2025"
+      },
+      {
+        "distance": 26,
+        "title_after": "Comparable to Perplexity! MindSearch: An AI Search Engine Mimicking Human Thought, Integrating Information from 300 Web Pages in 3 Minutes",
+        "title_before": "Comparable to Perplexity! MindSearch: An AI Search Engine Mimicking Human Thought, Integrating Information from 300 Web Pages in 3 Minutes",
+        "url": "https://www.aibase.com/news/10793"
+      },
+      {
+        "distance": 26,
+        "title_after": "8 бывших участниц IZ*ONE, чья карьера после группы сложилась наилучшим образом: Квон Ынби, Чхве Йена и другие - YesAsia.ru",
+        "title_before": "8 бывших участниц IZ*ONE, чья карьера после группы сложилась наилучшим образом: Квон Ынби, Чхве Йена и другие - YesAsia.ru",
+        "url": "https://www.yesasia.ru/article/1197467"
+      },
+      {
+        "distance": 26,
+        "title_after": "AI-Native Cloud | DigitalOcean",
+        "title_before": "AI-Native Cloud | DigitalOcean",
+        "url": "https://www.digitalocean.com/"
+      },
+      {
+        "distance": 26,
+        "title_after": "Home - BBC News",
+        "title_before": "Home - BBC News",
+        "url": "https://www.bbc.co.uk/news"
+      },
+      {
+        "distance": 25,
+        "title_after": "Latest Artificial Intelligence News, Photos, Latest News Headlines about Artificial Intelligence-The Hindu",
+        "title_before": "Latest Artificial Intelligence News, Photos, Latest News Headlines about Artificial Intelligence-The Hindu",
+        "url": "https://www.thehindu.com/topic/artificial-intelligence/"
+      },
+      {
+        "distance": 25,
+        "title_after": "Cheap Flights to Japan from $325 (2026/2027)| TravelocityShop travelDecrease adultsIncrease adultsDecrease childrenIncrease childrenDecrease infantsIncrease infantsPrevious cardNext card",
+        "title_before": "Cheap Flights to Japan from $266 (2026/2027)| TravelocityShop travelDecrease adultsIncrease adultsDecrease childrenIncrease childrenDecrease infantsIncrease infantsPrevious cardNext card",
+        "url": "https://www.travelocity.com/Destinations-In-Japan.d89.Flight-Destinations"
+      },
+      {
+        "distance": 25,
+        "title_after": "Neuroscience News -- ScienceDaily",
+        "title_before": "Neuroscience News -- ScienceDaily",
+        "url": "https://www.sciencedaily.com/news/mind_brain/neuroscience/"
+      },
+      {
+        "distance": 25,
+        "title_after": "Everything You Need to Know About CyberPatriot’s National Youth Cyber Defense Competition — Veritas AI",
+        "title_before": "Everything You Need to Know About CyberPatriot’s National Youth Cyber Defense Competition — Veritas AI",
+        "url": "https://www.veritasai.com/veritasaiblog/everything-you-need-to-know-about-cyberpatriots-national-youth-cyber-defense-competition"
+      },
+      {
+        "distance": 25,
+        "title_after": "库里37分勇士战胜湖人，浓眉离开使湖人内线失去碾压优势|吉米·巴特勒|孟菲斯灰熊队|斯蒂芬·库里_网易订阅",
+        "title_before": "库里37分勇士战胜湖人，浓眉离开使湖人内线失去碾压优势|吉米·巴特勒|孟菲斯灰熊队|斯蒂芬·库里_网易订阅",
+        "url": "https://www.163.com/dy/article/JSA69K7E0552198A.html"
+      },
+      {
+        "distance": 25,
+        "title_after": "systemd-journald crashes with SIGABRT · Issue #35648 · systemd/systemd · GitHub",
+        "title_before": "systemd-journald crashes with SIGABRT · Issue #35648 · systemd/systemd · GitHub",
+        "url": "https://github.com/systemd/systemd/issues/35648"
+      },
+      {
+        "distance": 25,
+        "title_after": "什么是“日耳蛮学”？|种姓|宗教|人种|民族|犹太人_网易订阅",
+        "title_before": "什么是“日耳蛮学”？|种姓|宗教|人种|民族|犹太人_网易订阅",
+        "url": "https://www.163.com/dy/article/JQ5SIAGO05219T0D.html"
+      },
+      {
+        "distance": 24,
+        "title_after": "IonQ, Inc. (IONQ) Stock Price History 2021-2026",
+        "title_before": "IonQ, Inc. (IONQ) Stock Price History 2021-2026",
+        "url": "https://stockanalysis.com/stocks/ionq/history/"
+      },
+      {
+        "distance": 24,
+        "title_after": "Meet Dharmendra Pratap Singh, The Second Tallest Man In India With 8'2\" Height | Viral News - News18",
+        "title_before": "Meet Dharmendra Pratap Singh, The Second Tallest Man In India With 8'2\" Height | Viral News - News18",
+        "url": "https://www.news18.com/viral/meet-dharmendra-pratap-singh-the-second-tallest-man-in-india-with-82-height-9095801.html"
+      },
+      {
+        "distance": 24,
+        "title_after": "Albertfalvi Közösségi Ház",
+        "title_before": "Albertfalvi Közösségi Ház",
+        "url": "https://akh.ujbuda.hu/sites/default/files/attachments/files/akhujbudahu/2021_02/kana.pdf"
+      },
+      {
+        "distance": 24,
+        "title_after": "Easy With AI - Best AI Tools & Services",
+        "title_before": "Easy With AI - Best AI Tools & Services",
+        "url": "https://easywithai.com/"
+      },
+      {
+        "distance": 23,
+        "title_after": "Elon Musk and Shivon Zilis fourth kid's name sparks online buzz; Netizens warn ‘he’s gonna take revenge on us with…' | Hindustan Times",
+        "title_before": "Elon Musk and Shivon Zilis fourth kid's name sparks online buzz; Netizens warn ‘he’s gonna take revenge on us with…' | Hindustan Times",
+        "url": "https://www.hindustantimes.com/world-news/us-news/elon-musk-and-shivon-zilis-fourth-kids-name-sparks-online-buzz-netizens-warn-he-s-gonna-take-revenge-on-us-with-101740825097992.html"
+      },
+      {
+        "distance": 23,
+        "title_after": "How to Monitor a Raydium Liquidity Pool",
+        "title_before": "How to Monitor a Raydium Liquidity Pool",
+        "url": "https://www.helius.dev/blog/how-to-monitor-a-raydium-liquidity-pool"
+      },
+      {
+        "distance": 23,
+        "title_after": "OpenAI Debuts New GPT-4.5 Model for ChatGPT - MacRumorsOpen MenuShow RoundupsShow Forums menuVisit ForumsOpen Sidebar",
+        "title_before": "OpenAI Debuts New GPT-4.5 Model for ChatGPT - MacRumorsOpen MenuShow RoundupsShow Forums menuVisit ForumsOpen Sidebar",
+        "url": "https://www.macrumors.com/2025/02/27/openai-gpt-4-5-model/"
+      },
+      {
+        "distance": 23,
+        "title_after": "Israel Calendar - Nefesh B'Nefesh",
+        "title_before": "Israel Calendar - Nefesh B'Nefesh",
+        "url": "https://www.nbn.org.il/israel-calendar/"
+      },
+      {
+        "distance": 23,
+        "title_after": "Mark Carney - Prime Minister of Canada | Prime Minister of Canada",
+        "title_before": "Mark Carney - Prime Minister of Canada | Prime Minister of Canada",
+        "url": "https://www.pm.gc.ca/en"
+      },
+      {
+        "distance": 23,
+        "title_after": "15 Most Popular and Famous Footballers in the World 2026 (Ranked)",
+        "title_before": "15 Most Popular and Famous Footballers in the World 2025 (Ranked)",
+        "url": "https://www.givemesport.com/famous-most-popular-football-soccer-players-ranked/"
+      },
+      {
+        "distance": 23,
+        "title_after": "Transgender female disc golfer removed from women's event amid legal drama | Fox News",
+        "title_before": "Transgender female disc golfer removed from women's event amid legal drama | Fox News",
+        "url": "https://www.foxnews.com/sports/transgender-female-disc-golfer-removed-womens-event-legal-drama"
+      },
+      {
+        "distance": 23,
+        "title_after": "Donald Trump | Today's latest from Al JazeeraplayShow navigation menuplaysearchcaret-leftcaret-rightblinking-dotplay-arrowplay videoplay videoplay-arrowplay-arrowplay videoplay videoplay-arrowplay-arr",
+        "title_before": "Donald Trump | Donald Trump | Today's latest from Al JazeeraplayShow navigation menuplaysearchcaret-leftcaret-rightplay-arrowblinking-dotplay-arrowplay videoplay videoplay-arrowplay-arrowplay videopla",
+        "url": "https://www.aljazeera.com/tag/donald-trump/"
+      },
+      {
+        "distance": 23,
+        "title_after": "只有华人能让英特尔“再次伟大”？｜观点精选_观点频道_财新网",
+        "title_before": "只有华人能让英特尔“再次伟大”？｜观点精选_观点频道_财新网",
+        "url": "https://opinion.caixin.com/2025-03-24/102301625.html"
+      },
+      {
+        "distance": 23,
+        "title_after": "IOC to allocate $925 mln for organizing 2026 Winter Olympics in Italy - Sports - TASS",
+        "title_before": "IOC to allocate $925 mln for organizing 2026 Winter Olympics in Italy - Sports - TASS",
+        "url": "https://tass.com/sports/1065369"
+      },
+      {
+        "distance": 22,
+        "title_after": "每日AI资讯、热点、动态、融资、产品发布 | AI工具集",
+        "title_before": "每日AI资讯、热点、动态、融资、产品发布 | AI工具集",
+        "url": "https://ai-bot.cn/daily-ai-news/"
+      },
+      {
+        "distance": 22,
+        "title_after": "Here are the 10 happiest cities in America: See if your hometown made the list | Fox News",
+        "title_before": "Here are the 10 happiest cities in America: See if your hometown made the list | Fox News",
+        "url": "https://www.foxnews.com/lifestyle/here-are-10-happiest-cities-america-some-astonishing-locations"
+      },
+      {
+        "distance": 22,
+        "title_after": "I più bei complimenti in romanesco, detti cor core",
+        "title_before": "I più bei complimenti in romanesco, detti cor core",
+        "url": "https://www.roma.com/i-piu-bei-complimenti-di-roma-che-possono-rendere-migliori-le-giornate-delle-persone/"
+      },
+      {
+        "distance": 22,
+        "title_after": "Cholesky decomposition - Wikipedia",
+        "title_before": "Cholesky decomposition - Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Cholesky_decomposition"
+      },
+      {
+        "distance": 22,
+        "title_after": "What Strategies Are Auto Parts Retailers Executing in 2014? | The Motley FoolArrow downArrow upArrow downArrow downArrow upArrow upArrow downArrow downArrow downArrow downArrow upArrow downArrow up",
+        "title_before": "What Strategies Are Auto Parts Retailers Executing in 2014? | The Motley FoolArrow downArrow downArrow downArrow upArrow downArrow downArrow downArrow downArrow downArrow downArrow downArrow down",
+        "url": "https://www.fool.com/investing/general/2014/03/13/what-strategies-are-auto-parts-retailers-executing.aspx"
+      },
+      {
+        "distance": 22,
+        "title_after": "Issue with MixinGradle · Issue #744 · minerllabs/minerl · GitHub",
+        "title_before": "Issue with MixinGradle · Issue #744 · minerllabs/minerl · GitHub",
+        "url": "https://github.com/minerllabs/minerl/issues/744"
+      },
+      {
+        "distance": 22,
+        "title_after": "Новини дня України. Всі останні події в Україні сьогодні онлайн. Найсвіжіші новини України - Главком",
+        "title_before": "Новини дня України. Всі останні події в Україні сьогодні онлайн. Найсвіжіші новини України - Главком",
+        "url": "https://glavcom.ua/country.html"
+      },
+      {
+        "distance": 22,
+        "title_after": "Искусственный интеллект в каждом смартфоне: что ждет нас дальшеПрисоединиться к Pravda.Ru о науке в TelegramПрисоединиться к Pravda.Ru о науке в VKПрисоединиться к Pravda.Ru о науке в Одноклассниках",
+        "title_before": "Искусственный интеллект в каждом смартфоне: что ждет нас дальшеПрисоединиться к Pravda.Ru о науке в TelegramПрисоединиться к Pravda.Ru о науке в VKПрисоединиться к Pravda.Ru о науке в Одноклассниках",
+        "url": "https://www.pravda.ru/news/science/2194052-chatgpt-global-growth/"
+      },
+      {
+        "distance": 21,
+        "title_after": "Upcoming Trainings & Certifications",
+        "title_before": "Upcoming Trainings & Certifications",
+        "url": "https://www.hypnosisalliance.com/iact/training_overview.php"
+      },
+      {
+        "distance": 21,
+        "title_after": "Events | Downtown Austin Alliance",
+        "title_before": "Events | Downtown Austin Alliance",
+        "url": "https://downtownaustin.com/events-calendar/"
+      },
+      {
+        "distance": 21,
+        "title_after": "任天堂Switch2真机曝光：U形支架、磁吸Joy-Con接口 - Nintendo 任天堂 - cnBeta.COM",
+        "title_before": "任天堂Switch2真机曝光：U形支架、磁吸Joy-Con接口 - Nintendo 任天堂 - cnBeta.COM",
+        "url": "https://www.cnbeta.com.tw/articles/game/1466070.htm"
+      },
+      {
+        "distance": 21,
+        "title_after": "RUU TNI Resmi Disahkan, Apa Saja Pasal-pasal yang Berubah?",
+        "title_before": "RUU TNI Resmi Disahkan, Apa Saja Pasal-pasal yang Berubah?",
+        "url": "https://www.kompas.com/jawa-tengah/read/2025/03/20/114549988/ruu-tni-resmi-disahkan-apa-saja-pasal-pasal-yang-berubah"
+      },
+      {
+        "distance": 21,
+        "title_after": "Mỹ Latinh - thị trường tiềm năng của doanh nghiệp Việt Nam",
+        "title_before": "Mỹ Latinh - thị trường tiềm năng của doanh nghiệp Việt Nam",
+        "url": "https://thuonghieucongluan.com.vn/my-latinh-thi-truong-tiem-nang-cua-doanh-nghiep-viet-nam-a201288.html"
+      },
+      {
+        "distance": 21,
+        "title_after": "Bitcoin price today, BTC to USD live price, marketcap and chart | CoinMarketCap",
+        "title_before": "Bitcoin price today, BTC to USD live price, marketcap and chart | CoinMarketCap",
+        "url": "https://coinmarketcap.com/currencies/bitcoin/"
+      },
+      {
+        "distance": 20,
+        "title_after": "'Valorant' patch 5.0 will take Split out of rotation when it adds Pearl",
+        "title_before": "'Valorant' patch 5.0 will take Split out of rotation when it adds Pearl",
+        "url": "https://www.nme.com/news/valorant-patch-5-0-will-take-split-out-of-rotation-when-it-adds-underwater-map-pearl-3249110"
+      },
+      {
+        "distance": 20,
+        "title_after": "Total Solar Eclipse Safety - NASA Science",
+        "title_before": "Total Solar Eclipse Safety - NASA Science",
+        "url": "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/safety/"
+      },
+      {
+        "distance": 20,
+        "title_after": "新华网_让新闻离你更近",
+        "title_before": "新华网_让新闻离你更近",
+        "url": "http://www.news.cn/"
+      },
+      {
+        "distance": 20,
+        "title_after": "Sakura and matcha from 150-year-old Kyoto tea merchant ice creams arrive at Baskin-Robbins Japan | SoraNews24 —Japan News—",
+        "title_before": "Sakura and matcha from 150-year-old Kyoto tea merchant ice creams arrive at Baskin-Robbins Japan | SoraNews24 —Japan News—",
+        "url": "https://soranews24.com/2024/02/29/sakura-and-matcha-from-150-year-old-kyoto-tea-merchant-ice-creams-arrive-at-baskin-robbins-japan/"
+      },
+      {
+        "distance": 20,
+        "title_after": "Llama 4 Scout - Intelligence, Performance & Price Analysis | Artificial Analysis",
+        "title_before": "Llama 4 Scout - Intelligence, Performance & Price Analysis | Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/llama-4-scout"
+      },
+      {
+        "distance": 20,
+        "title_after": "���i.com - �}�C�N���\\�t�g Minecraft�F Nintendo Switch Edition ���i���ڃO���t",
+        "title_before": "���i.com - �}�C�N���\\�t�g Minecraft�F Nintendo Switch Edition ���i���ڃO���t",
+        "url": "https://kakaku.com/item/K0000959385/pricehistory/"
+      },
+      {
+        "distance": 20,
+        "title_after": "FBI: Fake Ransomware Attack Claims Sent to US Executives via Snail Mail - SecurityWeek",
+        "title_before": "FBI: Fake Ransomware Attack Claims Sent to US Executives via Snail Mail - SecurityWeek",
+        "url": "https://www.securityweek.com/fbi-fake-ransomware-attack-claims-sent-to-us-executives-via-snail-mail/"
+      },
+      {
+        "distance": 20,
+        "title_after": "Este mapa muestra la posición exacta de las antenas móviles que tienes cerca",
+        "title_before": "Este mapa muestra la posición exacta de las antenas móviles que tienes cerca",
+        "url": "https://www.xataka.com/moviles/este-mapa-muestra-posicion-exacta-antenas-moviles-que-tienes-cerca"
+      },
+      {
+        "distance": 20,
+        "title_after": "Cattle Population by Country 2026chevronchevronchevron",
+        "title_before": "Cattle Population by Country 2026chevronchevronchevron",
+        "url": "https://worldpopulationreview.com/country-rankings/cattle-population-by-country"
+      },
+      {
+        "distance": 19,
+        "title_after": "Saint-Cirq Lapopie Lot",
+        "title_before": "Saint-Cirq Lapopie Lot",
+        "url": "https://www.saintcirqlapopie.fr/commune-st-cirq-lapopie"
+      },
+      {
+        "distance": 19,
+        "title_after": "Proton schützt Protonmail mit Technologien von Wisekey | Netzwoche",
+        "title_before": "Proton schützt Protonmail mit Technologien von Wisekey | Netzwoche",
+        "url": "https://www.netzwoche.ch/news/2018-05-29/proton-schuetzt-protonmail-mit-technologien-von-wisekey"
+      },
+      {
+        "distance": 19,
+        "title_after": "GitHub - SafeAILab/EAGLE: Official Implementation of EAGLE-1 (ICML'24), EAGLE-2 (EMNLP'24), and EAGLE-3 (NeurIPS'25). · GitHub",
+        "title_before": "GitHub - SafeAILab/EAGLE: Official Implementation of EAGLE-1 (ICML'24), EAGLE-2 (EMNLP'24), and EAGLE-3 (NeurIPS'25). · GitHub",
+        "url": "https://github.com/SafeAILab/EAGLE"
+      },
+      {
+        "distance": 19,
+        "title_after": "Top 7 Popular Theories About The One Piece Treasure | PINKVILLA: Entertainment",
+        "title_before": "Top 7 Popular Theories About The One Piece Treasure | PINKVILLA: Entertainment",
+        "url": "https://www.pinkvilla.com/entertainment/anime/top-7-popular-theories-about-the-one-piece-treasure-1284886"
+      },
+      {
+        "distance": 19,
+        "title_after": "Models – Hugging Facegoogle-tensorflow",
+        "title_before": "Models – Hugging Facegoogle-tensorflow",
+        "url": "https://huggingface.co/models"
+      },
+      {
+        "distance": 19,
+        "title_after": "The Best DPS Units In Genshin Impact",
+        "title_before": "The Best DPS Units In Genshin Impact",
+        "url": "https://www.thegamer.com/genshin-impact-best-dps-characters-ranked/"
+      },
+      {
+        "distance": 19,
+        "title_after": "From the 804 to the World: Nettspend's Meteoric Rise - RVA Mag",
+        "title_before": "From the 804 to the World: Nettspend's Meteoric Rise - RVA Mag",
+        "url": "https://rvamag.com/music/hip-hop/from-the-804-to-the-world-nettspends-meteoric-rise.html"
+      },
+      {
+        "distance": 19,
+        "title_after": "'Family Guy' Writing Process - Business InsiderBusiness InsiderAccount iconAccount icon",
+        "title_before": "'Family Guy' Writing Process - Business InsiderBusiness InsiderAccount iconAccount icon",
+        "url": "https://www.businessinsider.com/family-guy-writing-process-2014-9"
+      },
+      {
+        "distance": 19,
+        "title_after": "Trump says he ‘couldn’t care less’ if foreign automakers raise prices due to tariffsNBC News LogoSearchSearchLiveNBC News LogoToday Logo",
+        "title_before": "Trump says he ‘couldn’t care less’ if foreign automakers raise prices due to tariffsNBC News LogoSearchSearchLiveNBC News LogoToday Logo",
+        "url": "https://www.nbcnews.com/politics/donald-trump/trump-says-couldnt-care-less-automakers-raise-prices-tariffs-rcna198731"
+      },
+      {
+        "distance": 19,
+        "title_after": "Llama 3.3 Instruct 70B - Intelligence, Performance & Price Analysis | Artificial Analysis",
+        "title_before": "Llama 3.3 70B - Intelligence, Performance & Price Analysis | Artificial Analysis",
+        "url": "https://artificialanalysis.ai/models/llama-3-3-instruct-70b"
+      },
+      {
+        "distance": 18,
+        "title_after": "Tato Bicudo, do PODE, é eleito prefeito de Elias Fausto (SP) | Eleições 2024 - Estadão",
+        "title_before": "Tato Bicudo, do PODE, é eleito prefeito de Elias Fausto (SP) | Eleições 2024 - EstadãoLoading...Loading...",
+        "url": "https://www.estadao.com.br/politica/eleicoes/2024/resultado-prefeito-eleito-sp-elias-fausto-primeiro-turno/"
+      },
+      {
+        "distance": 18,
+        "title_after": "Egypt vacation packages from $148 | KAYAK",
+        "title_before": "Egypt vacation packages from $198 | KAYAK",
+        "url": "https://www.kayak.com/packages/egypt"
+      },
+      {
+        "distance": 18,
+        "title_after": "Egg prices reach record high as costs jump 10.4% last month",
+        "title_before": "Egg prices reach record high as costs jump 10.4% last month",
+        "url": "https://www.wwnytv.com/2025/03/12/egg-prices-reach-record-high-costs-jump-104-last-month/"
+      },
+      {
+        "distance": 18,
+        "title_after": "Solipsyzm",
+        "title_before": "Solipsyzm",
+        "url": "https://forum.lem.pl/index.php?topic=340.0"
+      },
+      {
+        "distance": 18,
+        "title_after": "Protests against Elon Musk's role in Trump administration swarm Tesla showrooms | PBS News",
+        "title_before": "Protests against Elon Musk's role in Trump administration swarm Tesla showrooms | PBS News",
+        "url": "https://www.pbs.org/newshour/politics/protests-against-elon-musks-role-in-trump-administration-swarm-tesla-showrooms"
+      },
+      {
+        "distance": 18,
+        "title_after": "Champions League - All first leg quarter-final results",
+        "title_before": "Champions League - All first leg quarter-final results",
+        "url": "https://en.parisfans.fr/champions-league-all-first-leg-quarter-final-results.html"
+      },
+      {
+        "distance": 18,
+        "title_after": "Next.js | endoflife.dateLinkMenuExpand(external link)DocumentSearchCopyCopied",
+        "title_before": "Next.js | endoflife.dateLinkMenuExpand(external link)DocumentSearchCopyCopied",
+        "url": "https://endoflife.date/nextjs"
+      },
+      {
+        "distance": 18,
+        "title_after": "2 bedroom apartments for rent in Rome, Italy | HousingAnywhere",
+        "title_before": "2 bedroom apartments for rent in Rome, Italy | HousingAnywhere",
+        "url": "https://housinganywhere.com/s/Rome--Italy/two-bedroom-apartments"
+      },
+      {
+        "distance": 17,
+        "title_after": "Keeping the F-22 Credible Through 2030 Will Cost At Least $9 Billion, USAF Leaders Say",
+        "title_before": "Keeping the F-22 Credible Through 2030 Will Cost At Least $9 Billion, USAF Leaders Say",
+        "url": "https://www.airandspaceforces.com/f-22-credible-9-billion-air-force/"
+      },
+      {
+        "distance": 17,
+        "title_after": "Chemistry jobs in Europe | Nature Careers",
+        "title_before": "Chemistry jobs in Europe | Nature Careers",
+        "url": "https://www.nature.com/naturecareers/jobs/chemistry/europe/"
+      },
+      {
+        "distance": 17,
+        "title_after": "Titles owned by Wilton Public Library",
+        "title_before": "Titles owned by Wilton Public Library",
+        "url": "https://wiltonia.biblionix.com/catalog/titles/"
+      },
+      {
+        "distance": 17,
+        "title_after": "MITRE shares 2024's top 25 most dangerous software weaknesses",
+        "title_before": "MITRE shares 2024's top 25 most dangerous software weaknesses",
+        "url": "https://www.bleepingcomputer.com/news/security/mitre-shares-2024s-top-25-most-dangerous-software-weaknesses/"
+      },
+      {
+        "distance": 17,
+        "title_after": "Giorgio Moroder - Val Gardena - Dolomites, Italy",
+        "title_before": "Giorgio Moroder - Val Gardena - Dolomites, Italy",
+        "url": "https://www.valgardena-groeden.com/en/leisure-activities/pubs-and-entertainment/music/giorgio-moroder/"
+      },
+      {
+        "distance": 17,
+        "title_after": "Kemptown Beachfront Vacation Rentals | Airbnb",
+        "title_before": "Kemptown Beachfront Vacation Rentals | Airbnb",
+        "url": "https://www.airbnb.com/kemptown-brighton-and-hove-united-kingdom/stays/beachfront"
+      },
+      {
+        "distance": 17,
+        "title_after": "2024 Nissan Qashqai e-Power review | CarExpert",
+        "title_before": "2024 Nissan Qashqai e-Power review | CarExpert",
+        "url": "https://www.carexpert.com.au/car-reviews/2024-nissan-qashqai-e-power-review"
+      },
+      {
+        "distance": 16,
+        "title_after": "Apple Patches Recent Zero-Days in Older iPhones - SecurityWeek",
+        "title_before": "Apple Patches Recent Zero-Days in Older iPhones - SecurityWeek",
+        "url": "https://www.securityweek.com/apple-patches-recent-zero-days-in-older-iphones/"
+      },
+      {
+        "distance": 16,
+        "title_after": "LGBT+ groups | MeetupBending Spoons",
+        "title_before": "LGBT+ groups | MeetupBending Spoons",
+        "url": "https://www.meetup.com/topics/lgbtq-friendly/fr/"
+      },
+      {
+        "distance": 16,
+        "title_after": "Nikolai Durov: The Genius Behind Telegram & TON",
+        "title_before": "Nikolai Durov: The Genius Behind Telegram & TON",
+        "url": "https://indodax.com/academy/en/nikolai-durov-the-genius-of-telegram/"
+      },
+      {
+        "distance": 16,
+        "title_after": "GitHub warns users to enable 2FA before upcoming deadline",
+        "title_before": "GitHub warns users to enable 2FA before upcoming deadline",
+        "url": "https://www.bleepingcomputer.com/news/software/github-warns-users-to-enable-2fa-before-upcoming-deadline/"
+      },
+      {
+        "distance": 16,
+        "title_after": "Nejbohatší procento lidí vlastní až polovinu světového bohatství | Hospodářské noviny (HN.cz)",
+        "title_before": "Nejbohatší procento lidí vlastní až polovinu světového bohatství | Hospodářské noviny (HN.cz)",
+        "url": "https://byznys.hn.cz/c1-62945760-nejbohatsi-procento-lidi-vlastni-az-polovinu-svetoveho-bohatstvi"
+      },
+      {
+        "distance": 16,
+        "title_after": "나나, '김수현은 나의 이상형' - The Korea Herald",
+        "title_before": "나나, '김수현은 나의 이상형' - The Korea Herald",
+        "url": "https://www.koreaherald.com/article/3642894"
+      },
+      {
+        "distance": 16,
+        "title_after": "Cheese giant in new deal with McDonald's - Dairy Industries International",
+        "title_before": "Cheese giant in new deal with McDonald's - Dairy Industries International",
+        "url": "https://www.dairyindustries.com/news/884/cheese-giant-in-new-deal-with-mcdonalds/"
+      },
+      {
+        "distance": 16,
+        "title_after": "Эмоциональные качели: почему возникают и как их остановить",
+        "title_before": "Эмоциональные качели: почему возникают и как их остановитьЭмоциональные качели: почему возникают и как их остановить",
+        "url": "https://psypsy.online/emoczionalnye-kacheli/"
+      },
+      {
+        "distance": 16,
+        "title_after": "2025 MLB Home Run Leader Odds: Schwarber Favored After 4-Homer Night | FOX SportsArrow pointing to the leftArrow pointing to the right",
+        "title_before": "2025 MLB Home Run Leader Odds: Schwarber Favored After 4-Homer Night | FOX SportsArrow pointing to the leftArrow pointing to the right",
+        "url": "https://www.foxsports.com/stories/mlb/2025-mlb-home-run-leader-odds"
+      },
+      {
+        "distance": 16,
+        "title_after": "Poražení miliardáři za rok 2024. Komu loňský rok sebral nejvíce? | e15.cz",
+        "title_before": "Poražení miliardáři za rok 2024. Komu loňský rok sebral nejvíce? | e15.cz",
+        "url": "https://www.e15.cz/byznys/porazeni-z-rad-miliardaru-za-rok-2024-komu-uplynuly-rok-sebral-nejvice-1421261"
+      },
+      {
+        "distance": 16,
+        "title_after": "Best Electric Cars for 2025 - The Tech Edvocate",
+        "title_before": "Best Electric Cars for 2025 - The Tech Edvocate",
+        "url": "https://www.thetechedvocate.org/best-electric-cars-for-2025/"
+      },
+      {
+        "distance": 16,
+        "title_after": "DPR RI Sahkan RUU TNI di Tengah Gelombang Penolakan Masyarakat Sipil",
+        "title_before": "DPR RI Sahkan RUU TNI di Tengah Gelombang Penolakan Masyarakat Sipil",
+        "url": "https://www.suara.com/bisnis/2025/03/20/110532/dpr-ri-sahkan-ruu-tni-di-tengah-gelombang-penolakan-masyarakat-sipil"
+      },
+      {
+        "distance": 16,
+        "title_after": "List of all Presidents of India from 1950 to 2025 with tenure",
+        "title_before": "List of all Presidents of India from 1950 to 2025 with tenure",
+        "url": "https://www.jagranjosh.com/general-knowledge/list-of-all-presidents-of-india-from1947-to-2017-with-tenure-1500293855-1"
+      },
+      {
+        "distance": 16,
+        "title_after": "Shazam - Music Discovery, Charts & Song Lyrics",
+        "title_before": "Shazam - Music Discovery, Charts & Song Lyrics",
+        "url": "https://www.shazam.com/"
+      },
+      {
+        "distance": 15,
+        "title_after": "Nvidia's Top AI Event Is Here: Will Nvidia Stock Rise During March 18 Through March 21? | The Motley FoolArrow downArrow upArrow downArrow downArrow upArrow upArrow downArrow downArrow downArrow downA",
+        "title_before": "Nvidia's Top AI Event Is Here: Will Nvidia Stock Rise During March 18 Through March 21? | The Motley FoolArrow downArrow downArrow downArrow upArrow downArrow downArrow downArrow downArrow downArrow d",
+        "url": "https://www.fool.com/investing/2025/03/17/nvda-stock-gtc-2025-ai-stocks/"
+      },
+      {
+        "distance": 15,
+        "title_after": "八田エミリがかわいいけど何者？大学・カップ数・彼氏の有無を調査！",
+        "title_before": "八田エミリがかわいいけど何者？大学・カップ数・彼氏の有無を調査！",
+        "url": "https://hyper-shoyu.com/hattaemiri/"
+      },
+      {
+        "distance": 15,
+        "title_after": "TURBOFAN Synonyms & Antonyms - 9 words | Thesaurus.com",
+        "title_before": "TURBOFAN Synonyms & Antonyms - 9 words | Thesaurus.com",
+        "url": "https://www.thesaurus.com/browse/turbofan"
+      },
+      {
+        "distance": 15,
+        "title_after": "川普关税威胁来势汹汹 贸易顺差国恐首当其冲 - SWI swissinfo.ch",
+        "title_before": "川普关税威胁来势汹汹 贸易顺差国恐首当其冲 - SWI swissinfo.ch",
+        "url": "https://www.swissinfo.ch/chi/%E5%B7%9D%E6%99%AE%E5%85%B3%E7%A8%8E%E5%A8%81%E8%83%81%E6%9D%A5%E5%8A%BF%E6%B1%B9%E6%B1%B9-%E8%B4%B8%E6%98%93%E9%A1%BA%E5%B7%AE%E5%9B%BD%E6%81%90%E9%A6%96%E5%BD%93%E5%85%B6%E5%86%B2/88879163"
+      },
+      {
+        "distance": 15,
+        "title_after": "Shellix.cc Alternatives & Competitors - SaaSHubOfficially verified detailsOfficially verified details",
+        "title_before": "Shellix.cc Alternatives & Competitors - SaaSHubOfficially verified detailsOfficially verified details",
+        "url": "https://www.saashub.com/shellix-cc-alternatives"
+      },
+      {
+        "distance": 15,
+        "title_after": "Философ Дэвид Бенатар: рожать детей - большая ошибка - BBC News Русская служба",
+        "title_before": "Философ Дэвид Бенатар: рожать детей - большая ошибка - BBC News Русская служба",
+        "url": "https://www.bbc.com/russian/features-42513155"
+      },
+      {
+        "distance": 15,
+        "title_after": "Calendar - Paris Arbitration Week",
+        "title_before": "Calendar - Paris Arbitration Week",
+        "url": "https://parisarbitrationweek.com/event/"
+      },
+      {
+        "distance": 15,
+        "title_after": "¿Cuándo fue el último eclipse lunar total y cuándo es el siguiente? Todo lo que sucedió durante la última ‘Luna de sangre’ - AS.com",
+        "title_before": "¿Cuándo fue el último eclipse lunar total y cuándo es el siguiente? Todo lo que sucedió durante la última ‘Luna de sangre’ - AS.com",
+        "url": "https://as.com/actualidad/ciencia/cuando-fue-el-ultimo-eclipse-lunar-total-y-cuando-es-el-siguiente-todo-lo-que-sucedio-durante-la-ultima-luna-de-sangre-n/"
+      },
+      {
+        "distance": 15,
+        "title_after": "Solar Storms and Flares - NASA Science",
+        "title_before": "Solar Storms and Flares - NASA Science",
+        "url": "https://science.nasa.gov/sun/solar-storms-and-flares/"
+      },
+      {
+        "distance": 15,
+        "title_after": "西門町美食推薦25間！火鍋燒肉吃到飽、必比登牛肉麵、老字號小吃一次看｜食尚玩家",
+        "title_before": "西門町美食推薦25間！火鍋燒肉吃到飽、必比登牛肉麵、老字號小吃一次看｜食尚玩家",
+        "url": "https://supertaste.tvbs.com.tw/pack/346543"
+      },
+      {
+        "distance": 14,
+        "title_after": "Вольфсбург — РБ Лейпциг: превью и прогноз на матч в рамках двадцать девятого тура чемпионата Германии сезона-2024/25 (09.04.2025) - Soccer365",
+        "title_before": "Вольфсбург — РБ Лейпциг: превью и прогноз на матч в рамках двадцать девятого тура чемпионата Германии сезона-2024/25 (09.04.2025) - Soccer365",
+        "url": "https://soccer365.ru/news/22692/"
+      },
+      {
+        "distance": 14,
+        "title_after": "Best Digital Asset Management Software for Microsoft Azure",
+        "title_before": "Best Digital Asset Management Software for Microsoft Azure",
+        "url": "https://sourceforge.net/software/digital-asset-management/integrates-with-microsoft-azure/"
+      },
+      {
+        "distance": 14,
+        "title_after": "Tesla Adds New Anti-Theft Protection for Supercharger Cables - Not a Tesla App",
+        "title_before": "Tesla Adds New Anti-Theft Protection for Supercharger Cables - Not a Tesla App",
+        "url": "https://www.notateslaapp.com/news/2548/tesla-adds-new-anti-theft-protection-for-supercharger-cables"
+      },
+      {
+        "distance": 14,
+        "title_after": "Alibaba unveils Qwen 2.5-Max AI model, saying it outperforms DeepSeek-V3 - SiliconANGLE",
+        "title_before": "Alibaba unveils Qwen 2.5-Max AI model, saying it outperforms DeepSeek-V3 - SiliconANGLE",
+        "url": "https://siliconangle.com/2025/01/29/alibaba-unveils-qwen-2-5-max-ai-model-saying-outperforms-deepseek-v3/"
+      },
+      {
+        "distance": 14,
+        "title_after": "牛奶怎么选？教你看配料表和营养成分表！ - 医院汇 - 丁香园",
+        "title_before": "牛奶怎么选？教你看配料表和营养成分表！ - 医院汇 - 丁香园",
+        "url": "https://y.dxy.cn/hospital/1144/901881.html"
+      },
+      {
+        "distance": 14,
+        "title_after": "Should You Really Buy Stocks as President Trump's Tariffs Take Effect? History Gives a Clear Answer. | The Motley FoolArrow downArrow upArrow downArrow downArrow upArrow upArrow downArrow downArrow do",
+        "title_before": "Should You Really Buy Stocks as President Trump's Tariffs Take Effect? History Gives a Clear Answer. | The Motley FoolXArrow downArrow downArrow downArrow upArrow downArrow downArrow downArrow downArr",
+        "url": "https://www.fool.com/investing/2025/04/04/buy-stocks-president-trumps-tariffs-take-effect/"
+      },
+      {
+        "distance": 14,
+        "title_after": "Eddie Howe has now been admitted to hospital - Sending our best - NUFC The Mag",
+        "title_before": "Eddie Howe has now been admitted to hospital - Sending our best - NUFC The Mag",
+        "url": "https://www.themag.co.uk/2025/04/eddie-howe-has-now-been-admitted-to-hospital-sending-our-best/"
+      },
+      {
+        "distance": 14,
+        "title_after": "2025년 국내 증시 변화: 공매도 재개와 거래시간 연장 :: 이야기를 맛있게, 건강하게, 이야기 공간♧",
+        "title_before": "2025년 국내 증시 변화: 공매도 재개와 거래시간 연장",
+        "url": "https://mmeang.tistory.com/299"
+      },
+      {
+        "distance": 14,
+        "title_after": "Komplexe Zahlen • Rechenregeln und Beispiele · Studyflix",
+        "title_before": "Komplexe Zahlen • Rechenregeln und Beispiele · [mit Video]",
+        "url": "https://studyflix.de/mathematik/komplexe-zahlen-2521"
+      },
+      {
+        "distance": 14,
+        "title_after": "Working Holiday Chile: Qué Es, Cómo Funciona, Requisitos - Tips y Noticias de Finanzas y Envíos de Dinero | Global66",
+        "title_before": "Working Holiday Chile: Qué Es, Cómo Funciona, Requisitos - Tips y Noticias de Finanzas y Envíos de Dinero | Global66",
+        "url": "https://global66.com/blog/working-holiday-chile/"
+      },
+      {
+        "distance": 14,
+        "title_after": "Which is better OpenAI or Google?",
+        "title_before": "Which is better OpenAI or Google?",
+        "url": "https://www.designgurus.io/answers/detail/which-is-better-openai-or-google"
+      },
+      {
+        "distance": 14,
+        "title_after": "Couteau de lancer",
+        "title_before": "Couteau de lancer",
+        "url": "https://www.hyperprotec.com/261-couteau-de-lancer"
+      },
+      {
+        "distance": 14,
+        "title_after": "Antarctica Travel Videos | Adventure LifeAdventure Life on Facebook (opens in a new tab)Adventure Life on YouTube (opens in a new tab)Adventure Life on Instagram (opens in a new tab)Adventure Life on ",
+        "title_before": "Antarctica Travel Videos | Adventure LifeAdventure Life on Facebook (opens in a new tab)Adventure Life on YouTube (opens in a new tab)Adventure Life on Instagram (opens in a new tab)Adventure Life on ",
+        "url": "https://www.adventure-life.com/antarctica/videos"
+      },
+      {
+        "distance": 14,
+        "title_after": "Publications - Kadir Has University",
+        "title_before": "Publications - Kadir Has University",
+        "url": "https://www.khas.edu.tr/en/publications/"
+      },
+      {
+        "distance": 14,
+        "title_after": "دونالد ترامب: كندا ترد على تعرفة ترامب الجمركية، واقتصاديون يحذرون من ارتفاع أسعار مجموعة من المنتجات - BBC News عربي",
+        "title_before": "دونالد ترامب: كندا ترد على تعرفة ترامب الجمركية، واقتصاديون يحذرون من ارتفاع أسعار مجموعة من المنتجات - BBC News عربي",
+        "url": "https://www.bbc.com/arabic/articles/c4g3rqvpnqdo"
+      },
+      {
+        "distance": 14,
+        "title_after": "Best VR Headsets of 2026: My Favorite Hardware Right Now - CNET",
+        "title_before": "Best VR Headsets of 2026: My Favorite Hardware Right Now - CNET",
+        "url": "https://www.cnet.com/tech/gaming/best-vr-headset/"
+      },
+      {
+        "distance": 14,
+        "title_after": "Dylan’s Candy Shop in Waikiki to close up shop | Honolulu Star-Advertiser",
+        "title_before": "Dylan’s Candy Shop in Waikiki to close up shop | Honolulu Star-Advertiser",
+        "url": "https://www.staradvertiser.com/2024/03/11/breaking-news/dylans-candy-shop-in-waikiki-to-close-up-shop/"
+      },
+      {
+        "distance": 14,
+        "title_after": "Futuro de la IA: 5 avances para las empresas",
+        "title_before": "Futuro de la IA: 5 avances para las empresas",
+        "url": "https://www.aecoc.es/innovation-hub-noticias/5-avances-de-la-inteligencia-artificial-que-probablemente-veremos-en-los-proximos-5-anos/"
+      },
+      {
+        "distance": 14,
+        "title_after": "Request Rejected",
+        "title_before": "Request Rejected",
+        "url": "https://www.crucial.com/support/articles-faq-memory/what-is-a-memory-rank"
+      },
+      {
+        "distance": 14,
+        "title_after": "lmarena-ai (Arena)",
+        "title_before": "lmarena-ai (Arena)",
+        "url": "https://huggingface.co/lmarena-ai"
+      },
+      {
+        "distance": 13,
+        "title_after": "Important dates and timelines for Canada's 2025 federal election | Vancouver SunVancouver Sun",
+        "title_before": "Important dates and timelines for Canada's 2025 federal election | Vancouver SunVancouver Sun",
+        "url": "https://vancouversun.com/news/federal_election/canada-election-2025-important-dates-timelines"
+      },
+      {
+        "distance": 13,
+        "title_after": "Na Štědrý den ČT uvede Janákovu pohádku s Matoušem Rumlem a Markem Ebenem | Totalfilm.cz",
+        "title_before": "Na Štědrý den ČT uvede Janákovu pohádku s Matoušem Rumlem a Markem Ebenem | Totalfilm.cz",
+        "url": "https://www.totalfilm.cz/2019/11/stedry-den-ct-uvede-janakovu-pohadku-matousem-rumlem-markem-ebenem/"
+      },
+      {
+        "distance": 13,
+        "title_after": "K-ESG 가이드라인을 통한 E.S.G. 평가결과 분석 및 평가지표 개선방안 연구 | 연구보고서 | 발간물 | 한국법제연구원 KLRI",
+        "title_before": "K-ESG 가이드라인을 통한 E.S.G. 평가결과 분석 및 평가지표 개선방안 연구 | 연구보고서 | 발간물 | 한국법제연구원 KLRI",
+        "url": "https://klri.re.kr/kor/publication/2097/view.do"
+      },
+      {
+        "distance": 13,
+        "title_after": "BerkeleyX: The Science of Happiness | edX",
+        "title_before": "BerkeleyX: The Science of Happiness | edX",
+        "url": "https://www.edx.org/learn/happiness/university-of-california-berkeley-the-science-of-happiness"
+      },
+      {
+        "distance": 13,
+        "title_after": "Al via le nuove tariffe Inail: istruzioni operative per l’autoliquidazione",
+        "title_before": "Al via le nuove tariffe Inail: istruzioni operative per l’autoliquidazione",
+        "url": "https://www.edotto.com/articolo/al-via-le-nuove-tariffe-inail-istruzioni-operative-per-lautoliquidazione"
+      },
+      {
+        "distance": 13,
+        "title_after": "Developing Effective Content Moderation Guidelines - The definitive Guide",
+        "title_before": "Developing Effective Content Moderation Guidelines - The definitive GuideClose mobile menuLinkedIn",
+        "url": "https://sightengine.com/knowledge-center/effective-content-moderation-guidelines-the-guide"
+      },
+      {
+        "distance": 13,
+        "title_after": "Real Personal Consumption Expenditures (PCEC96) | FRED | St. Louis Fed",
+        "title_before": "Real Personal Consumption Expenditures (PCEC96) | FRED | St. Louis Fed",
+        "url": "https://fred.stlouisfed.org/series/PCEC96"
+      },
+      {
+        "distance": 13,
+        "title_after": "Weak or Strong Hydroponic Water Pressure (4 Causes & Tips) | Your Indoor Herbs and GardenExpandSearchToggle MenuSearchPreviousContinueContinueContinueContinueContinueContinueContinuePinterestFacebookI",
+        "title_before": "Weak or Strong Hydroponic Water Pressure (4 Causes & Tips) | Your Indoor Herbs and GardenExpandSearchToggle MenuSearchPreviousContinueContinueContinueContinueContinueContinueContinuePinterestFacebookI",
+        "url": "https://www.yourindoorherbs.com/hydroponic-water-pressure/"
+      },
+      {
+        "distance": 13,
+        "title_after": "Gebruikmaken - 2 definities - Encyclo",
+        "title_before": "Gebruikmaken - 2 definities - Encyclo",
+        "url": "https://www.encyclo.nl/begrip/gebruikmaken"
+      },
+      {
+        "distance": 13,
+        "title_after": "What is LLM? - Large Language Models Explained - AWS",
+        "title_before": "What is LLM? - Large Language Models Explained - AWS",
+        "url": "https://aws.amazon.com/what-is/large-language-model/"
+      },
+      {
+        "distance": 13,
+        "title_after": "Czech news in brief for April 10: Thursday's top headlines - Prague, Czech Republic",
+        "title_before": "Czech news in brief for April 10: Thursday's top headlines - Prague, Czech Republic",
+        "url": "https://www.expats.cz/czech-news/article/czech-news-in-brief-for-april-10-2025-thursday-top-headlines"
+      },
+      {
+        "distance": 13,
+        "title_after": "Highest Single-Target DPS Characters In Genshin Impact",
+        "title_before": "Highest Single-Target DPS Characters In Genshin Impact",
+        "url": "https://www.thegamer.com/genshin-impact-best-single-target-dps-characters-ranked/"
+      },
+      {
+        "distance": 13,
+        "title_after": "Poland Maps & Facts - World Atlas",
+        "title_before": "Poland Maps & Facts - World Atlas",
+        "url": "https://www.worldatlas.com/maps/poland"
+      },
+      {
+        "distance": 13,
+        "title_after": "Yakuza Remastered Collection Review - RPGamer",
+        "title_before": "Yakuza Remastered Collection Review - RPGamer",
+        "url": "https://rpgamer.com/review/yakuza-remastered-collection-review/"
+      },
+      {
+        "distance": 13,
+        "title_after": "Septic System Permit Guide for Utah County Contractors",
+        "title_before": "Septic System Permit Guide for Utah County Contractors",
+        "url": "https://www.andersoneng.com/septic-system-permit-in-utah-county-a-guide-to-for-general-contractors/"
+      },
+      {
+        "distance": 13,
+        "title_after": "GitHub - raspberrypi/linux: Kernel source tree for Raspberry Pi-provided kernel builds. Issues unrelated to the linux kernel should be posted on the community forum at https://forums.raspberrypi.com/ ",
+        "title_before": "GitHub - raspberrypi/linux: Kernel source tree for Raspberry Pi-provided kernel builds. Issues unrelated to the linux kernel should be posted on the community forum at https://forums.raspberrypi.com/ ",
+        "url": "https://github.com/raspberrypi/linux"
+      },
+      {
+        "distance": 13,
+        "title_after": "Bóng đá: các lịch thi đấu Ngoại hạng Anh 2026/2027 - Livesport.com",
+        "title_before": "Bóng đá: các lịch thi đấu Ngoại hạng Anh 2026/2027 - Livesport.com",
+        "url": "https://www.livesport.com/vn/bong-da/england/premier-league/lich-thi-dau/"
+      },
+      {
+        "distance": 13,
+        "title_after": "canopylabs/orpheus-3b-0.1-ft · question",
+        "title_before": "canopylabs/orpheus-3b-0.1-ft · question",
+        "url": "https://huggingface.co/canopylabs/orpheus-3b-0.1-ft/discussions/2"
+      },
+      {
+        "distance": 13,
+        "title_after": "Roberts rejects Trump's call for impeaching judge who ruled against his deportation plans",
+        "title_before": "Roberts rejects Trump's call for impeaching judge who ruled against his deportation plans",
+        "url": "https://www.clickondetroit.com/news/politics/2025/03/18/trump-calls-for-impeaching-the-federal-judge-who-ruled-against-his-deportations/"
+      },
+      {
+        "distance": 13,
+        "title_after": "Computer Science Club Open Source Software Mirror",
+        "title_before": "Computer Science Club Open Source Software Mirror",
+        "url": "https://mirror.csclub.uwaterloo.ca/"
+      },
+      {
+        "distance": 13,
+        "title_after": "3 Stocks That Could Benefit From New Trump Tariffs | The Motley FoolArrow downArrow upArrow downArrow downArrow upArrow upArrow downArrow downArrow downArrow downArrow upArrow downArrow upX",
+        "title_before": "3 Stocks That Could Benefit From New Trump Tariffs | The Motley FoolXArrow downArrow downArrow downArrow upArrow downArrow downArrow downArrow downArrow downArrow downArrow downArrow down",
+        "url": "https://www.fool.com/investing/2025/04/01/3-stocks-that-could-benefit-from-new-trump-tariffs/"
+      },
+      {
+        "distance": 13,
+        "title_after": "Anthropic may soon launch a new Claude 3.7 Sonnet 500K model",
+        "title_before": "Anthropic may soon launch a new Claude 3.7 Sonnet 500K model",
+        "url": "https://www.testingcatalog.com/anthropic-may-soon-launch-claude-3-7-sonnet-with-500k-token-context-window/"
+      },
+      {
+        "distance": 12,
+        "title_after": "Top 5 Supermarket Retail Chains In Norway | ESM Magazine00.Logo/Light/LogotypemailMenu Icon52986C3A-0A1E-42EE-AC3B-BCD6D90CD47DSearch ButtonDE4CC0DE-5FC3-4494-BCBF-4D50B00366B500.Logo/Light/Logotypema",
+        "title_before": "Top 5 Supermarket Retail Chains In Norway | ESM Magazine00.Logo/Light/LogotypemailMenu Icon52986C3A-0A1E-42EE-AC3B-BCD6D90CD47DSearch ButtonDE4CC0DE-5FC3-4494-BCBF-4D50B00366B500.Logo/Light/Logotypema",
+        "url": "https://www.esmmagazine.com/retail/top-5-supermarket-retail-chains-in-norway-240435/"
+      },
+      {
+        "distance": 12,
+        "title_after": "Driscoll’s Top 10 NBA Players of the 2024-25 Season - Prime Time Sports Talk",
+        "title_before": "Driscoll’s Top 10 NBA Players of the 2024-25 Season - Prime Time Sports Talk",
+        "url": "https://primetimesportstalk.com/driscolls-top-10-nba-players-of-the-2024-25-season/"
+      },
+      {
+        "distance": 12,
+        "title_after": "How DeepSeek-V3 Could Reshape AI and Tech Markets | Coface",
+        "title_before": "How DeepSeek-V3 Could Reshape AI and Tech Markets | Coface",
+        "url": "https://www.coface.com/news-economy-and-insights/deepseek-sends-shockwaves-across-ai-industry-and-financial-markets"
+      },
+      {
+        "distance": 12,
+        "title_after": "以巴衝突：以色列稱「這是我們的9/11」，以軍與哈馬斯仍在加沙激戰 - BBC News 中文",
+        "title_before": "以巴衝突：以色列稱「這是我們的9/11」，以軍與哈馬斯仍在加沙激戰 - BBC News 中文",
+        "url": "https://www.bbc.com/zhongwen/trad/world-67044823"
+      },
+      {
+        "distance": 12,
+        "title_after": "25+ Active Energy Efficiency Grants for Nonprofits in Florida | Instrumentl Grant Database",
+        "title_before": "25+ Active Energy Efficiency Grants for Nonprofits in Florida | Instrumentl Grant Database",
+        "url": "https://www.instrumentl.com/browse-grants/florida/energy-efficiency-grants-for-nonprofits"
+      },
+      {
+        "distance": 12,
+        "title_after": "Warszawa – Wikipedia, wolna encyklopedia",
+        "title_before": "Warszawa – Wikipedia, wolna encyklopedia",
+        "url": "https://pl.wikipedia.org/wiki/Warszawa"
+      },
+      {
+        "distance": 12,
+        "title_after": "Best Camera Phones Under 30000 in India (Dec 2026) | Smartprix",
+        "title_before": "Best Camera Phones Under 30000 in India (Nov 2026) | Smartprix",
+        "url": "https://www.smartprix.com/mobiles/best-camera-phones-under-30000-list"
+      },
+      {
+        "distance": 12,
+        "title_after": "Mistral AI Launches Codestral: AI Code Generation Across 80 Programming Languages - FossbytesSearchToggle MenuInstagramPreviousContinueContinueContinueContinueContinueContinueContinueInstagramThreadsF",
+        "title_before": "Mistral AI Launches Codestral: AI Code Generation Across 80 Programming Languages - FossbytesSearchToggle MenuInstagramPreviousContinueContinueContinueContinueContinueContinueContinueInstagramThreadsF",
+        "url": "https://fossbytes.com/mistral-ai-launches-codestral-ai-code-generation-across-80-programming-languages/"
+      },
+      {
+        "distance": 12,
+        "title_after": "Evolving Java news and case studies - InfoQ",
+        "title_before": "Evolving Java news and case studies - InfoQ",
+        "url": "https://www.infoq.com/java/"
+      },
+      {
+        "distance": 12,
+        "title_after": "Redmi Watch 5 Lite – MiStore.pk",
+        "title_before": "Redmi Watch 5 Lite – MiStore.pk",
+        "url": "https://mistore.pk/products/redmi-watch-5-lite"
+      },
+      {
+        "distance": 12,
+        "title_after": "18 Must-Read Sci-Fi and Fantasy Books Coming in April 2025",
+        "title_before": "18 Must-Read Sci-Fi and Fantasy Books Coming in April 2025",
+        "url": "https://therookiejurist.com/science-fiction-fantasy-books-april-2025-book-releases/"
+      },
+      {
+        "distance": 12,
+        "title_after": "The conviction of Marine Le Pen - New Statesman",
+        "title_before": "The conviction of Marine Le Pen - New Statesman",
+        "url": "https://www.newstatesman.com/world/europe/2025/03/marine-le-pen-banned-france-politics"
+      },
+      {
+        "distance": 12,
+        "title_after": "Twickenham Stadium VIP Hospitality Tickets - England RugbyShopping CartAdd to cartAdd to cartAdd to cart",
+        "title_before": "Twickenham Stadium VIP Hospitality Tickets - England RugbyShopping CartAdd to cartAdd to cartAdd to cartAdd to cartAdd to cartAdd to cart",
+        "url": "https://www.eventmasters.co.uk/twickenham-stadium.html"
+      },
+      {
+        "distance": 12,
+        "title_after": "Meta Releases Llama 3.3: a Multilingual Model with Enhanced Performance and Efficiency - InfoQ",
+        "title_before": "Meta Releases Llama 3.3: a Multilingual Model with Enhanced Performance and Efficiency - InfoQ",
+        "url": "https://www.infoq.com/news/2024/12/meta-releases-llama-3/"
+      },
+      {
+        "distance": 12,
+        "title_after": "FEEMERJ – Federação de Esportes de Montanha do Estado do Rio de Janeiro",
+        "title_before": "FEEMERJ – Federação de Esportes de Montanha do Estado do Rio de Janeiro",
+        "url": "https://feemerj.org/"
+      },
+      {
+        "distance": 12,
+        "title_after": "Charles Schwab",
+        "title_before": "Charles Schwab",
+        "url": "https://www.schwab.com/learn/story/will-us-dollar-be-dethroned"
+      },
+      {
+        "distance": 11,
+        "title_after": "В Армении растут случаи ОРЗ и пневмонии, эксперт назвала распространенные виды инфекций",
+        "title_before": "В Армении растут случаи ОРЗ и пневмонии, эксперт назвала распространенные виды инфекций",
+        "url": "https://newsarmenia.am/news/society/v-armenii-rastut-sluchai-orz-i-pnevmonii-ekspert-nazvala-rasprostranennye-vidy-infektsiy/"
+      },
+      {
+        "distance": 11,
+        "title_after": "Пентест Active Directory. Часть 1 / ХабрПоискНаписать публикациюНастройкиОбновитьВремя чтенияОхват и читателиВсего голосов 12: ↑12 и ↓0Добавить в закладкиПоделитьсяКомментарииОтправить сообщениеКоммен",
+        "title_before": "Пентест Active Directory. Часть 1 / ХабрХабрПоискРедактироватьНастройкиОбновитьВремя на прочтениеОхват и читателиВсего голосов 12: ↑12 и ↓0Добавить в закладкиПоделитьсяКомментарииОтправить сообщениеКо",
+        "url": "https://habr.com/ru/companies/otus/articles/481348/"
+      },
+      {
+        "distance": 11,
+        "title_after": "메크마인드로보틱스 2024 Open Day 행사 개최, 국내 투자 지속 확대 | 메크마인드로보틱스 | Mech-Mind Robotics",
+        "title_before": "메크마인드로보틱스 2024 Open Day 행사 개최, 국내 투자 지속 확대-메크마인드로보틱스 | Mech-Mind Robotics",
+        "url": "https://kr.mech-mind.com/NewsStd/N0075.html"
+      },
+      {
+        "distance": 11,
+        "title_after": "PyPI Download Stats",
+        "title_before": "PyPI Download Stats",
+        "url": "https://pypistats.org/packages/hyperopt"
+      },
+      {
+        "distance": 11,
+        "title_after": "Home Page-California Energy Commission",
+        "title_before": "Home Page-California Energy Commission",
+        "url": "https://www.energy.ca.gov/"
+      },
+      {
+        "distance": 11,
+        "title_after": "ChatGPT Leans Liberal, Meta's LLaMA Conservative: Study - Business InsiderBusiness InsiderAccount iconAccount icon",
+        "title_before": "ChatGPT Leans Liberal, Meta's LLaMA Conservative: Study - Business InsiderBusiness InsiderAccount iconAccount icon",
+        "url": "https://www.businessinsider.com/research-study-openai-chatgpt-liberal-bias-meta-llama-conservative-2023-8"
+      },
+      {
+        "distance": 11,
+        "title_after": "Surpreendentes naufrágios na costa brasileira - Aventuras na História",
+        "title_before": "Surpreendentes naufrágios na costa brasileira - Aventuras na História",
+        "url": "https://aventurasnahistoria.com.br/noticias/reportagem/historia-naufragios-na-costa-brasileira.phtml"
+      },
+      {
+        "distance": 11,
+        "title_after": "历任领导-清华大学",
+        "title_before": "历任领导-清华大学",
+        "url": "https://www.tsinghua.edu.cn/xxgk/lrld.htm"
+      },
+      {
+        "distance": 11,
+        "title_after": "TV Premiere Dates 2025 | Rotten Tomatoes",
+        "title_before": "TV Premiere Dates 2025 | Rotten Tomatoes",
+        "url": "https://editorial.rottentomatoes.com/article/tv-premiere-dates-2025/"
+      },
+      {
+        "distance": 11,
+        "title_after": "Top 10 Best Cafes To Work From In Turin - UPDATED: December, 2026",
+        "title_before": "Top 10 Best Cafes To Work From In Turin - UPDATED: November, 2026",
+        "url": "https://laptopfriendlycafe.com/best-cafes-to-work-from-in-turin"
+      },
+      {
+        "distance": 11,
+        "title_after": "VfL Wolfsburg in der Krise - Niederlage auch bei Union Berlin | ndr.deNDR LogoSportclub",
+        "title_before": "VfL Wolfsburg in der Krise - Niederlage auch bei Union Berlin | ndr.deNDR LogoSportclub",
+        "url": "https://www.ndr.de/sport/fussball/Bundesliga-Woelfe-VfL-Wolfsburg-Union-Berlin,wolfsburg20750.html"
+      },
+      {
+        "distance": 11,
+        "title_after": "Where to Watch Battle for Dream Island - Season 1 • Episode 16 - Vomitaco Full Episode Online - Plex",
+        "title_before": "Where to Watch Battle for Dream Island - Season 1 • Episode 16 - Vomitaco Online - Plex",
+        "url": "https://watch.plex.tv/show/battle-for-dream-island-1/season/1/episode/16"
+      },
+      {
+        "distance": 11,
+        "title_after": "Apple founded to sell Apple-1 computer: Today in Apple history",
+        "title_before": "Apple founded to sell Apple-1 computer: Today in Apple history",
+        "url": "https://www.cultofmac.com/apple-history/apple-computer-founded"
+      },
+      {
+        "distance": 11,
+        "title_after": "Обзор 8 лучших сервисов для мониторинга социальных сетей",
+        "title_before": "Обзор 8 лучших сервисов для мониторинга социальных сетей",
+        "url": "https://www.unisender.com/ru/blog/monitoring-sotsialnyh-setey/"
+      },
+      {
+        "distance": 11,
+        "title_after": "Hardik Pandya reacts to massive backlash by Rohit Sharma fans over Mumbai Indians captaincy in IPL 2024 | Cricket",
+        "title_before": "Hardik Pandya reacts to massive backlash by Rohit Sharma fans over Mumbai Indians captaincy in IPL 2024 | Cricket",
+        "url": "https://www.hindustantimes.com/cricket/hardik-pandya-reacts-to-massive-backlash-by-rohit-sharma-fans-over-mumbai-indians-captaincy-in-ipl-2024-101710777566093.html"
+      },
+      {
+        "distance": 11,
+        "title_after": "В Ашхабаде уничтожают малый бизнес - Хроника Туркменистана",
+        "title_before": "В Ашхабаде уничтожают малый бизнес - Хроника Туркменистана",
+        "url": "https://www.hronikatm.com/2025/04/small-businesses-are-being-destroyed-in-ashgabat/"
+      },
+      {
+        "distance": 10,
+        "title_after": "5 AI Trends Shaping the Future of Public Sector in 2025 | Google Cloud Blog",
+        "title_before": "5 AI Trends Shaping the Future of Public Sector in 2025 | Google Cloud Blog",
+        "url": "https://cloud.google.com/blog/topics/public-sector/5-ai-trends-shaping-the-future-of-the-public-sector-in-2025"
+      },
+      {
+        "distance": 10,
+        "title_after": "Spolu Party Leaders Sign Coalition Pact For Autumn General Election - Brno Daily",
+        "title_before": "Spolu Party Leaders Sign Coalition Pact For Autumn General Election - Brno Daily",
+        "url": "https://brnodaily.com/2025/03/25/news/politics/spolu-party-leaders-sign-coalition-pact-for-autumn-general-election/"
+      },
+      {
+        "distance": 10,
+        "title_after": "【ハイジ男子の実態調査】およそ6割の男性がハイジニーナにしたことで清潔感が増したと回答！｜プレスリリース（愛媛新聞ＯＮＬＩＮＥ）記事詳細｜愛媛新聞ONLINE",
+        "title_before": "【ハイジ男子の実態調査】およそ6割の男性がハイジニーナにしたことで清潔感が増したと回答！｜プレスリリース（愛媛新聞ＯＮＬＩＮＥ）記事詳細｜愛媛新聞ONLINE",
+        "url": "https://www.ehime-np.co.jp/article/prtimes12560"
+      },
+      {
+        "distance": 10,
+        "title_after": "指原莉乃、下の毛を全脱毛し\"モジャ原\"卒業! 峯岸みなみも\"ツル岸\"に | マイナビニュースマイナビニュースマイナビ",
+        "title_before": "指原莉乃、下の毛を全脱毛し\"モジャ原\"卒業! 峯岸みなみも\"ツル岸\"に | マイナビニュースマイナビニュースマイナビ",
+        "url": "https://news.mynavi.jp/article/20140923-a084/"
+      },
+      {
+        "distance": 10,
+        "title_after": "Managing Life Together: The Best Calendar Apps for Couples in 2025 - Sunsama Blog",
+        "title_before": "Managing Life Together: The Best Calendar Apps for Couples in 2025 - Sunsama Blog",
+        "url": "https://www.sunsama.com/blog/managing-life-together-the-best-calendar-apps-for-couples-in-2025"
+      },
+      {
+        "distance": 10,
+        "title_after": "Poets&Quants | MBA Roundup: World’s Most Influential Financial Centers of 2025",
+        "title_before": "Poets&Quants | MBA Roundup: World’s Most Influential Financial Centers of 2025",
+        "url": "https://poetsandquants.com/2024/11/11/mba-roundup-worlds-most-influential-financial-centers-of-2025/"
+      },
+      {
+        "distance": 10,
+        "title_after": "Прогноз курса доллара к турецкой лире — NBBO",
+        "title_before": "Прогноз курса доллара к турецкой лире — NBBO",
+        "url": "https://nbbo.ru/usd-try/"
+      },
+      {
+        "distance": 10,
+        "title_after": "Vorratsdose rechteckig | Machen Sie den Preisvergleich bei Nextag",
+        "title_before": "Vorratsdose rechteckig | Machen Sie den Preisvergleich bei Nextag",
+        "url": "https://www.nextag.de/shopping/products?search=vorratsdose-rechteckig"
+      },
+      {
+        "distance": 10,
+        "title_after": "OpenAI — Википедия",
+        "title_before": "OpenAI — Википедия",
+        "url": "https://ru.wikipedia.org/wiki/OpenAI"
+      },
+      {
+        "distance": 10,
+        "title_after": "Zorin OS simplifies the task of installing Windows apps on Linux. Here's how - ZDNET",
+        "title_before": "Zorin OS simplifies the task of installing Windows apps on Linux. Here's how - ZDNET",
+        "url": "https://www.zdnet.com/article/how-to-use-the-zorin-os-windows-app-support-feature/"
+      },
+      {
+        "distance": 10,
+        "title_after": "The best AI chatbots in 2026 | Zapier",
+        "title_before": "The best AI chatbots in 2026 | Zapier",
+        "url": "https://zapier.com/blog/best-ai-chatbot/"
+      },
+      {
+        "distance": 10,
+        "title_after": "‎Markul - Apple Music",
+        "title_before": "‎Markul - Apple Music",
+        "url": "https://music.apple.com/us/artist/markul/659860538"
+      },
+      {
+        "distance": 10,
+        "title_after": "Tecno Camon 40 Pro - Full phone specifications",
+        "title_before": "Tecno Camon 40 Pro - Full phone specifications",
+        "url": "https://www.gsmarena.com/tecno_camon_40_pro_5g-13695.php"
+      },
+      {
+        "distance": 10,
+        "title_after": "【LIVE】 Live Cam Tel Aviv - Israel | SkylineWebcams",
+        "title_before": "【LIVE】 Live Cam Tel Aviv - Israel | SkylineWebcams",
+        "url": "https://www.skylinewebcams.com/en/webcam/israel/tel-aviv/tel-aviv/tel-aviv.html"
+      },
+      {
+        "distance": 10,
+        "title_after": "Biblioteka Raczyńskich po remoncie. Zabytkowe wnętrza robią wrażenie!",
+        "title_before": "Biblioteka Raczyńskich po remoncie. Zabytkowe wnętrza robią wrażenie!",
+        "url": "https://www.whitemad.pl/biblioteka-raczynskich-po-remoncie/"
+      },
+      {
+        "distance": 10,
+        "title_after": "Chinese Researchers Use Quantum Computer to Fine-Tune Billion-Parameter AI Model",
+        "title_before": "Chinese Researchers Use Quantum Computer to Fine-Tune Billion-Parameter AI Model",
+        "url": "https://thequantuminsider.com/2025/04/07/chinese-researchers-use-quantum-computer-to-fine-tune-billion-parameter-ai-model/"
+      },
+      {
+        "distance": 10,
+        "title_after": "Blog Post Highlights Drupal’s AI Breakthroughs Revealed at DrupalCon Atlanta 2025",
+        "title_before": "Blog Post Highlights Drupal’s AI Breakthroughs Revealed at DrupalCon Atlanta 2025",
+        "url": "https://www.thedroptimes.com/47709/blog-post-highlights-drupals-ai-breakthroughs-revealed-at-drupalcon-atlanta-2025"
+      },
+      {
+        "distance": 10,
+        "title_after": "Autocracies outnumber democracies for the first time in 20 years: V-Demglobeglobe",
+        "title_before": "Autocracies outnumber democracies for the first time in 20 years: V-Demglobeglobe",
+        "url": "https://www.democracywithoutborders.org/36317/autocracies-outnumber-democracies-for-the-first-time-in-20-years-v-dem/"
+      },
+      {
+        "distance": 10,
+        "title_after": "How much VRAM do I need for LLM model fine-tuning?",
+        "title_before": "How much VRAM do I need for LLM model fine-tuning?",
+        "url": "https://modal.com/blog/how-much-vram-need-fine-tuning"
+      }
+    ],
+    "compared": 1991,
+    "live_both": 1157,
+    "moves": {
+      "blocked -> live": 40,
+      "blocked -> moved": 3,
+      "blocked -> other": 2,
+      "blocked -> unreachable": 1,
+      "dead -> blocked": 1,
+      "dead -> live": 2,
+      "dead -> moved": 3,
+      "dead -> other": 1,
+      "dead -> server-error": 1,
+      "dead -> unreachable": 1,
+      "live -> blocked": 28,
+      "live -> dead": 1,
+      "live -> moved": 12,
+      "live -> other": 1,
+      "live -> server-error": 1,
+      "live -> unreachable": 3,
+      "moved -> blocked": 6,
+      "moved -> dead": 1,
+      "moved -> live": 2,
+      "moved -> unreachable": 1,
+      "other -> live": 2,
+      "other -> unreachable": 3,
+      "server-error -> blocked": 1,
+      "server-error -> live": 1,
+      "server-error -> moved": 1,
+      "unreachable -> blocked": 2,
+      "unreachable -> dead": 3,
+      "unreachable -> live": 10,
+      "unreachable -> moved": 2,
+      "unreachable -> other": 2
+    }
+  }
+}
